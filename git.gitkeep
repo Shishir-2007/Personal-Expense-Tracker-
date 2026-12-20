@@ -1,0 +1,3 @@
+# Data directory for Personal Expense Tracker
+# Serialized transaction files (.dat) are saved here or in ~/.personal-expense-tracker/
+
